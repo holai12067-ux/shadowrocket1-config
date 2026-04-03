@@ -1,0 +1,1 @@
+# shadowrocket1-config
